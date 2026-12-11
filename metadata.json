@@ -1,0 +1,6 @@
+{
+  "name": "Strata Protocol",
+  "description": "Industry-specific REST APIs and Model Context Protocol (MCP) services for Maritime Freight, Clinical FHIR, and Treasury Clearing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
